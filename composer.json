@@ -1,6 +1,12 @@
 {
     "name": "b13/distributed-flysystem",
     "description": "Syncs files between frontend nodes in a multi-head environment based on PHP League / Flysystem",
+    "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=distributed-flysystem",
+    "support": {
+        "docs": "https://github.com/b13/distributed-flysystem#readme",
+        "source": "https://github.com/b13/distributed-flysystem",
+        "issues": "https://github.com/b13/distributed-flysystem/issues"
+    },
     "type": "typo3-cms-extension",
     "license": "GPL-2.0-or-later",
     "config": {
